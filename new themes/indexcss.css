@@ -1,0 +1,217 @@
+:root {
+    --main-color: rgb(0, 0, 255);
+    --bg-color: color-mix(in srgb, var(--main-color) 5%, white);
+    --h1-color: color-mix(in srgb, var(--main-color) 80%, white);
+    --h2-color: color-mix(in srgb, var(--main-color) 60%, white);
+    --block-color: rgb(255, 255, 255);
+    --fieldset-color: color-mix(in srgb, var(--main-color) 3%, white);
+    --thead-color: var(--main-color);
+    --tdata1-color: color-mix(in srgb, var(--main-color) 10%, white);
+    --tdata2-color: color-mix(in srgb, var(--main-color) 5%, white);
+    --tdata3-color: rgb(255, 255, 255);
+    --button-color: color-mix(in srgb, var(--main-color) 90%, rgb(0, 0, 0));
+    --dennad-color: rgb(123, 123, 123);
+    --hover-color: color-mix(in srgb, var(--main-color) 12%, white);
+    --radius: 10px;
+}
+
+@media (max-width: 600px) {
+    :root {
+        --main-color: rgb(255, 0, 0);
+    }
+    .galerie {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    :root {
+        --main-color: rgb(0, 255, 0);
+    }
+
+.galerie {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@keyframes tocit {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+    
+
+.body{
+    background-color: var(--bg-color);
+    font-family: Arial, sans-serif;
+}
+
+.title{
+    text-align: center;
+    color: var(--h1-color);
+}
+
+.title2{
+    color: var(--h2-color);
+    border-bottom: 2px solid var(--h2-color);
+}
+
+.block{
+    background-color: var(--block-color);
+    padding: 20px;
+    border-radius: var(--radius);
+    border: 1px solid rgb(137, 137, 137);
+}
+
+.fieldset{
+    background-color: var(--fieldset-color);
+    border: 1px solid rgb(207, 221, 238);
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: var(--radius);
+}
+
+.legend{
+    font-weight: bold;
+    color: var(--h1-color);
+}
+
+.input{
+    width: 96%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid rgb(207, 221, 238);
+    border-radius: 4px;
+}
+
+.label{
+    font-weight: bold;
+}
+.table{
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 15px;
+}
+.thead{
+    background-color: var(--thead-color);
+    color: rgb(255, 255, 255);
+    height: 30px;
+}
+
+.tdata1{
+    background-color: var(--tdata1-color);
+    color: rgb(0, 0, 0);
+    border-bottom: 1px solid rgb(207, 221, 238);
+    height: 30px;
+}
+
+.tdata2{
+    background-color: var(--tdata2-color);
+    color: rgb(0, 0, 0);
+    border-bottom: 1px solid rgb(207, 221, 238);
+    height: 30px;
+}
+.tdata3{
+    background-color: var(--tdata3-color);
+    border-bottom: 1px solid rgb(207, 221, 238);
+    height: 30px;
+}
+
+.textarea{
+    width: 100%;
+    height: 80px;
+}
+
+.button{
+    background-color: var(--button-color);
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0 auto;
+    display: flex;
+}
+
+.galerie {
+    animation: tocit 10s linear infinite;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 16px;
+}
+
+.karta {
+    background-color: white;
+    border:1px solid #cccccc;
+    border-radius: 5px;
+    padding: 35px;
+    text-align: center;
+}
+
+.karta:hover {
+    background-color: var(--hover-color);
+    border-color: var(--main-color);
+    cursor: pointer;
+}
+
+.cardtext {
+    color: var(--main-color);
+    font-weight: bolder;
+}
+
+.inst{
+    color:#686868
+}
+
+.program {
+    display:flex;
+    gap: 20px;
+}
+
+.den1 {
+    flex: 1;
+    background-color: #f8fbff;
+    padding: 16px;
+    border-radius: 5px;
+    color:#686868;
+}
+
+.den2 {
+    flex: 1;
+    background-color: #f8fbff;
+    padding: 16px;
+    border-radius: 5px;
+    color:#686868;
+}
+
+.dennad {
+    color: var(--dennad-color);
+    border-bottom: 2px solid #99b2ff;
+
+}
+
+.den1:hover {
+    background-color: #e8fad0;
+    border: 1px solid #0073ff;
+    cursor: pointer;
+}
+
+.den2:hover {
+    background-color: #a4ec92;
+    border: 1px solid #0073ff;
+    cursor: pointer;
+}
+
+li:hover {
+    color:#ff0000;
+    font-weight: bold;
+}
+
+.den2 li:hover {
+    color:#1911b9;
+    font-weight: bold;
+}
