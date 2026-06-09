@@ -16,7 +16,7 @@
 
     <div class="block">
 
-        <form>
+        <form id="formular">
 
             <h2 class="title2">Osobní údaje</h2>
 
@@ -26,22 +26,22 @@
 
                 <label class="label" for="jmeno">Jméno:</label>
                 <p>
-                    <input type="text" id="jmeno" class="input">
+                    <input type="text" name="jmeno" class="input" required>
                 </p>
 
                 <label class="label" for="prijmeni">Příjmení:</label>
                 <p>
-                    <input type="text" id="prijmeni" class="input">
+                    <input type="text" name="prijmeni" class="input">
                 </p>
 
                 <label class="label" for="email">E-mail:</label>
                 <p>
-                    <input type="email" id="email" class="input">
+                    <input type="email" name="email" class="input" required>
                 </p>
 
                 <label class="label" for="datum">Datum narození:</label>
                 <p>
-                    <input type="date" id="datum" class="input">
+                    <input type="date" name="datum" class="input" required>
                 </p>
 
             </fieldset>
@@ -79,24 +79,24 @@
             </table>
 
             <h3 class="title3">Výběr workshopu</h3>
-
+            
             <p>
-                <input type="radio" name="radioworkshop"> Programování
+                <input type="radio" name="radioworkshop" value="programovani"> Programování
             </p>
 
             <p>
-                <input type="radio" name="radioworkshop"> Grafika
+                <input type="radio" name="radioworkshop" value="grafika"> Grafika
             </p>
 
             <p>
-                <input type="radio" name="radioworkshop"> Robotika
+                <input type="radio" name="radioworkshop" value="robotika"> Robotika
             </p>
 
             <h2 class="title2">Doplňující informace</h2>
 
             <h3>Zkušenosti</h3>
 
-            <select>
+            <select name="zkusenosti" class="select">
                 <option>Začátečník</option>
                 <option>Středně pokročilý</option>
                 <option>Pokročilý</option>
@@ -105,15 +105,15 @@
             <h3>Vybavení</h3>
 
             <p>
-                <input type="checkbox"> Vlastní notebook
+                <input type="checkbox" name="vybaveni" value="notebook"> Vlastní notebook
             </p>
 
             <p>
-                <input type="checkbox"> Myš
+                <input type="checkbox" name="vybaveni" value="mys"> Myš
             </p>
 
             <p>
-                <input type="checkbox"> Sluchátka
+                <input type="checkbox" name="vybaveni" value="sluchatka"> Sluchátka
             </p>
 
             <h3>Poznámka</h3>
@@ -125,13 +125,17 @@
             <h3 class="title2">Souhlas</h3>
 
             <p>
-                <input type="checkbox"> Souhlasím se zpracováním údajů
+                <input type="checkbox" name="souhlas" value="ano" required> Souhlasím se zpracováním údajů
             </p>
 
             <button type="submit" class="button">
                 Odeslat
             </button>
 
+        <p id="vysledek" class="submit"></p>
+    
+        <p id="first-look"></p>
+        <pre id="json-output"></pre>
         </form>
 
     </div>
@@ -212,5 +216,6 @@
     <p>• Zkontrolujte správnost emailu</p>
     <p>• Vyberte pouze jeden workshop</p>
 
+<script src="indexjs.js"></script>
 </body>
 </html>

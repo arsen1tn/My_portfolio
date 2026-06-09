@@ -3,7 +3,7 @@
     --bg-color: color-mix(in srgb, var(--main-color) 5%, white);
     --h1-color: color-mix(in srgb, var(--main-color) 80%, white);
     --h2-color: color-mix(in srgb, var(--main-color) 60%, white);
-    --block-color: rgb(255, 255, 255);
+    --block-color: color-mix(in srgb, var(--main-color) 2%, white);
     --fieldset-color: color-mix(in srgb, var(--main-color) 3%, white);
     --thead-color: var(--main-color);
     --tdata1-color: color-mix(in srgb, var(--main-color) 10%, white);
@@ -214,4 +214,11 @@ li:hover {
 .den2 li:hover {
     color:#1911b9;
     font-weight: bold;
+}
+
+.submit {
+    text-align: center;
+    color: rgb(92, 255, 92);
+    font-weight: bold;
+    margin-top: 10px;
 }
